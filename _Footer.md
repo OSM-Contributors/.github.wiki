@@ -1,1 +1,1 @@
-(c) Open Stand Model Contributors 2012-2026. See License.md for full details.
+Copyright: Open Stand Model Contributors 2012-2026. See License.md for full details.
