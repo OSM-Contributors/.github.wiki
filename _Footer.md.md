@@ -1,9 +1,8 @@
 
 <p align="center">
-  <b>Project Name</b> • 
+  <b>Open Stand Model</b> • 
   <a href="https://github.com">Main Repository</a> • 
   <a href="https://github.com/issues">Report an Issue</a> • 
-  <a href="https://twitter.com">Twitter</a>
 </p>
 
 <p align="center">
